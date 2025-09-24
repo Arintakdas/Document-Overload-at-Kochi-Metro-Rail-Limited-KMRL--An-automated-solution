@@ -1,0 +1,2 @@
+# Document-Overload-at-Kochi-Metro-Rail-Limited-KMRL--An-automated-solution
+Every business day the organization generates and receives thousands of pages of material: engineering drawings, maintenance job cards, incident reports, vendor invoices, purchase-order correspondence, regulatory directives, environmental-impact studies, safety circulars, HR policies, legal opinions, and board-meeting minutes.
